@@ -1,0 +1,26 @@
+/* app.wxss */
+page {
+  background-color: #f5f7fa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+}
+
+.container {
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin: 30rpx 0 20rpx;
+  color: #333;
+}
+
+.button-primary {
+  background-color: #00bcd4;
+  color: white;
+  border-radius: 8rpx;
+  padding: 20rpx;
+  text-align: center;
+  margin: 20rpx 0;
+}

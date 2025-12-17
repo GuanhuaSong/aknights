@@ -1,0 +1,48 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/analysis/analysis",
+    "pages/gallery/gallery",
+    "pages/export/export"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#3d4a67",
+    "navigationBarTitleText": "明日方舟抽卡分析",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#00bcd4",
+    "backgroundColor": "#fff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "记录",
+        "iconPath": "assets/icons/add.png",
+        "selectedIconPath": "assets/icons/add_active.png"
+      },
+      {
+        "pagePath": "pages/analysis/analysis",
+        "text": "分析",
+        "iconPath": "assets/icons/chart.png",
+        "selectedIconPath": "assets/icons/chart_active.png"
+      },
+      {
+        "pagePath": "pages/gallery/gallery",
+        "text": "图鉴",
+        "iconPath": "assets/icons/book.png",
+        "selectedIconPath": "assets/icons/book_active.png"
+      },
+      {
+        "pagePath": "pages/export/export",
+        "text": "导出",
+        "iconPath": "assets/icons/export.png",
+        "selectedIconPath": "assets/icons/export_active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

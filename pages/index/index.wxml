@@ -1,0 +1,70 @@
+<!-- pages/index/index.wxml -->
+<view class="container">
+  <view class="section-title">新增抽卡记录</view>
+
+  <!-- 卡池选择 -->
+  <picker 
+    mode="selector" 
+    range="{{pools}}" 
+    range-key="name" 
+    value="{{selectedPoolIndex}}" 
+    bindchange="onPoolChange"
+  >
+    <view class="form-item">
+      <text>卡池：</text>
+      <text class="form-value">{{selectedPoolName}}</text> <!-- ✅ 安全显示 -->
+    </view>
+  </picker>
+
+  <!-- 干员名称 -->
+  <view class="form-item">
+    <text>干员名称：</text>
+    <input 
+      class="form-input" 
+      placeholder="例如：能天使、艾雅法拉" 
+      value="{{operator}}" 
+      bindinput="onOperatorInput" 
+    />
+  </view>
+
+  <!-- 星级选择 -->
+  <view class="form-item">
+    <text>星级：</text>
+    <picker 
+      mode="selector" 
+      range="{{[5, 6]}}" 
+      value="{{rarity - 5}}" 
+      bindchange="onRarityChange"
+    >
+      <view class="form-value">{{rarity}} 星</view>
+    </picker>
+  </view>
+
+  <!-- 是否UP目标 -->
+  <view class="form-item">
+    <text>是否为当期UP目标？</text>
+    <checkbox-group bindchange="onIsTargetChange">
+      <label>
+        <checkbox color="#00bcd4" value="true" checked="{{isTarget}}" /> 是
+      </label>
+    </checkbox-group>
+  </view>
+
+  <!-- 抽卡时间 -->
+  <view class="form-item">
+    <text>抽卡时间：</text>
+    <picker 
+      mode="datetime" 
+      value="{{timestamp}}" 
+      bindchange="onTimeChange"
+    >
+      <view class="form-value">{{timestamp}}</view>
+    </picker>
+  </view>
+
+  <!-- 提交按钮 -->
+  <button class="button-primary" bindtap="submitForm">保存记录</button>
+
+  <!-- 示例填充（开发用） -->
+  <!-- <button style="margin-top: 20rpx; background:#e0e0e0; color:#333;" bindtap="fillExample">填充示例</button> -->
+</view>
